@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "net.derex.mace.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": ["EnchantmentHelperMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

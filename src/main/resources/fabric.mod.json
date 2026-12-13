@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "mace_backport",
+  "version": "8.1.7.2",
+  "name": "Mace",
+  "description": "Unofficial Fabric port of Derex's Mace backport",
+  "authors": ["Derex"],
+  "license": "MIT",
+  "icon": "assets/mace_backport/icon.png",
+  "environment": "*",
+  "entrypoints": { "main": ["net.derex.mace.MaceMod"] },
+  "mixins": ["mace.mixins.json"],
+  "depends": { "fabricloader": ">=0.14.0", "minecraft": "1.16.5", "java": ">=8", "fabric": "*" }
+}
